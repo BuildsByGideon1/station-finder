@@ -1,0 +1,8 @@
+[build]
+command = "bun install"
+
+[deploy]
+startCommand = "bun run index.ts"
+
+[env]
+PORT = 3000
